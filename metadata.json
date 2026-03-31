@@ -1,0 +1,5 @@
+{
+  "name": "Socratic & Feynman Learning Tutor",
+  "description": "An AI-powered tutor that uses Socratic questioning and the Feynman technique to help you master any subject from your PDF documents.",
+  "requestFramePermissions": ["microphone"]
+}
